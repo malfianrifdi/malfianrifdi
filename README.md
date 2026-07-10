@@ -1,4 +1,4 @@
-# Hi there, I'm Rifdi Alfian!
+# Hi there, I'm Alfian Rifdi!
 
 ### Aspiring Cybersecurity & Cloud Engineer | Network & Server Management Specialist
 📍 Jakarta, Indonesia | 🎓 Computer & Network Engineering (TJKT) Student
